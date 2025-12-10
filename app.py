@@ -21,7 +21,7 @@ warnings.filterwarnings('ignore')
 
 # Set page config
 st.set_page_config(
-    page_title="Medical School Personal Statement Analyzer",
+    page_title="JACKS VERSION FOR CSC_590",
     page_icon="🏥",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -164,7 +164,7 @@ def create_pdf_report(segment_results, category_results, detected_cats):
     )
     
     # Title
-    elements.append(Paragraph("Medical School Personal Statement Analysis Report", title_style))
+    elements.append(Paragraph("JACKS REPORT", title_style))
     elements.append(Spacer(1, 12))
     
     # Date
@@ -172,7 +172,7 @@ def create_pdf_report(segment_results, category_results, detected_cats):
     elements.append(Spacer(1, 20))
     
     # Executive Summary
-    elements.append(Paragraph("EXECUTIVE SUMMARY", heading_style))
+    elements.append(Paragraph("JACKS EXECUTIVE SUMMARY", heading_style))
     
     # Calculate summary statistics
     avg_score = np.mean([category_results[cat]['score'] for cat in detected_cats]) if detected_cats else 0
@@ -190,7 +190,7 @@ def create_pdf_report(segment_results, category_results, detected_cats):
     
     summary_table = Table(summary_data, colWidths=[3*inch, 2*inch])
     summary_table.setStyle(TableStyle([
-        ('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#1f4788')),
+        ('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#36a84b')),
         ('TEXTCOLOR', (0, 0), (-1, 0), colors.whitesmoke),
         ('ALIGN', (0, 0), (-1, -1), 'LEFT'),
         ('FONTNAME', (0, 0), (-1, 0), 'Helvetica-Bold'),
@@ -1369,3 +1369,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
